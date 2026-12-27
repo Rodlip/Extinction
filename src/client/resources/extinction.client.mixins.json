@@ -1,0 +1,8 @@
+{
+	"required": true,
+	"package": "dev.extinction.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["AvatarRendererMixin", "CameraMixin", "EntityRenderDispatcherMixin", "FirstPersonMixin", "HumanoidModelMixin", "ItemInHandLayerMixin"],
+	"injectors": {"defaultRequire": 1},
+	"overwrites": {"requireAnnotations": true}
+}

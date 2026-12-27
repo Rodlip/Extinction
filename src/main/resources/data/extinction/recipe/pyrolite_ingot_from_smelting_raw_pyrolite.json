@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": "extinction:raw_pyrolite",
+ "result": {
+  "id": "extinction:pyrolite_ingot"
+ },
+ "experience": 1.5,
+ "cookingtime": 200,
+ "group": "pyrolite_ingot"
+}

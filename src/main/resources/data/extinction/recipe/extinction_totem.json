@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BXB",
+  "XTX",
+  "BXB"
+ ],
+ "key": {
+  "B": "extinction:dino_bone",
+  "X": "extinction:iridium_ingot",
+  "T": "extinction:storm_core"
+ },
+ "result": {
+  "id": "extinction:extinction_totem"
+ }
+}

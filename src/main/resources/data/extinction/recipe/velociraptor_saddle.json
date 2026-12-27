@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "LAL",
+  "CLC",
+  "C C"
+ ],
+ "key": {
+  "L": "minecraft:leather",
+  "A": "extinction:amber_block",
+  "C": "extinction:raptor_claw"
+ },
+ "result": {
+  "id": "extinction:velociraptor_saddle"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "extinction:amber"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "extinction:amber"
+   }
+  ]
+ }
+}

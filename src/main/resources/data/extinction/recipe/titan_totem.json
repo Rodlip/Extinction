@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BXB",
+  "XTX",
+  "BXB"
+ ],
+ "key": {
+  "B": "extinction:dino_bone",
+  "X": "extinction:cretacite_ingot",
+  "T": "extinction:broodmother_claw"
+ },
+ "result": {
+  "id": "extinction:titan_totem"
+ }
+}

@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "dev.extinction.test.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["GlSurfaceMixin"],
+	"injectors": {"defaultRequire": 1}
+}

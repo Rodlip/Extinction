@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "extinction:item/red_giant_spawn_egg"
+ }
+}

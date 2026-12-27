@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "extinction:chicxulub"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.extinction.chicxulub.title"
+  },
+  "description": {
+   "translate": "advancements.extinction.chicxulub.description"
+  },
+  "icon": {
+   "id": "extinction:chicxulub"
+  },
+  "frame": "challenge"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "parent": "extinction:red_giant"
+}

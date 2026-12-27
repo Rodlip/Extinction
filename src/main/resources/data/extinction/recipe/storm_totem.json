@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "LXL",
+  "XTX",
+  "LXL"
+ ],
+ "key": {
+  "L": "minecraft:copper_ingot",
+  "X": "extinction:pyrolite_ingot",
+  "T": "extinction:titan_plate"
+ },
+ "result": {
+  "id": "extinction:storm_totem"
+ }
+}

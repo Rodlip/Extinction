@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "extinction:pyrolite_block"
+ ],
+ "result": {
+  "id": "extinction:pyrolite_ingot",
+  "count": 9
+ }
+}

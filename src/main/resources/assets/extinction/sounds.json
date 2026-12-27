@@ -1,0 +1,360 @@
+{
+ "slash": {
+  "subtitle": "subtitles.extinction.slash",
+  "sounds": [
+   {
+    "name": "extinction:slash"
+   }
+  ]
+ },
+ "sever": {
+  "subtitle": "subtitles.extinction.sever",
+  "sounds": [
+   {
+    "name": "extinction:sever"
+   }
+  ]
+ },
+ "sheathe": {
+  "subtitle": "subtitles.extinction.sheathe",
+  "sounds": [
+   {
+    "name": "extinction:sheathe"
+   }
+  ]
+ },
+ "button": {
+  "subtitle": "subtitles.extinction.button",
+  "sounds": [
+   {
+    "name": "extinction:button"
+   }
+  ]
+ },
+ "gleep": {
+  "subtitle": "subtitles.extinction.gleep",
+  "sounds": [
+   {
+    "name": "extinction:gleep"
+   }
+  ]
+ },
+ "galaxies": {
+  "subtitle": "subtitles.extinction.galaxies",
+  "sounds": [
+   {
+    "name": "extinction:galaxies"
+   }
+  ]
+ },
+ "cosmic_impact": {
+  "subtitle": "subtitles.extinction.cosmic_impact",
+  "sounds": [
+   {
+    "name": "extinction:cosmic_impact"
+   }
+  ]
+ },
+ "punch": {
+  "subtitle": "subtitles.extinction.punch",
+  "sounds": [
+   {
+    "name": "extinction:punch"
+   }
+  ]
+ },
+ "aura": {
+  "subtitle": "subtitles.extinction.aura",
+  "sounds": [
+   {
+    "name": "extinction:aura"
+   }
+  ]
+ },
+ "blink": {
+  "subtitle": "subtitles.extinction.blink",
+  "sounds": [
+   {
+    "name": "extinction:blink"
+   }
+  ]
+ },
+ "ki": {
+  "subtitle": "subtitles.extinction.ki",
+  "sounds": [
+   {
+    "name": "extinction:ki"
+   }
+  ]
+ },
+ "fists": {
+  "subtitle": "subtitles.extinction.fists",
+  "sounds": [
+   {
+    "name": "extinction:fists",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "glass": {
+  "subtitle": "subtitles.extinction.glass",
+  "sounds": [
+   {
+    "name": "extinction:glass",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "crowd": {
+  "subtitle": "subtitles.extinction.crowd",
+  "sounds": [
+   {
+    "name": "extinction:crowd"
+   }
+  ]
+ },
+ "strides": {
+  "subtitle": "subtitles.extinction.strides",
+  "sounds": [
+   {
+    "name": "extinction:strides"
+   }
+  ]
+ },
+ "gate": {
+  "subtitle": "subtitles.extinction.gate",
+  "sounds": [
+   {
+    "name": "extinction:gate"
+   }
+  ]
+ },
+ "zone": {
+  "subtitle": "subtitles.extinction.zone",
+  "sounds": [
+   {
+    "name": "extinction:zone"
+   }
+  ]
+ },
+ "wave": {
+  "subtitle": "subtitles.extinction.wave",
+  "sounds": [
+   {
+    "name": "extinction:wave"
+   }
+  ]
+ },
+ "rex_roar": {
+  "subtitle": "subtitles.extinction.rex_roar",
+  "sounds": [
+   {
+    "name": "extinction:rex_roar",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "raptor_screech": {
+  "subtitle": "subtitles.extinction.raptor_screech",
+  "sounds": [
+   {
+    "name": "extinction:raptor_screech"
+   }
+  ]
+ },
+ "raptor_call": {
+  "subtitle": "subtitles.extinction.raptor_call",
+  "sounds": [
+   {
+    "name": "extinction:raptor_call"
+   }
+  ]
+ },
+ "dino_grunt": {
+  "subtitle": "subtitles.extinction.dino_grunt",
+  "sounds": [
+   {
+    "name": "extinction:dino_grunt"
+   }
+  ]
+ },
+ "dino_hurt": {
+  "subtitle": "subtitles.extinction.dino_hurt",
+  "sounds": [
+   {
+    "name": "extinction:dino_hurt"
+   }
+  ]
+ },
+ "dino_death": {
+  "subtitle": "subtitles.extinction.dino_death",
+  "sounds": [
+   {
+    "name": "extinction:dino_death"
+   }
+  ]
+ },
+ "trike_bellow": {
+  "subtitle": "subtitles.extinction.trike_bellow",
+  "sounds": [
+   {
+    "name": "extinction:trike_bellow"
+   }
+  ]
+ },
+ "ptera_cry": {
+  "subtitle": "subtitles.extinction.ptera_cry",
+  "sounds": [
+   {
+    "name": "extinction:ptera_cry"
+   }
+  ]
+ },
+ "dodo_call": {
+  "subtitle": "subtitles.extinction.dodo_call",
+  "sounds": [
+   {
+    "name": "extinction:dodo_call"
+   }
+  ]
+ },
+ "brood_roar": {
+  "subtitle": "subtitles.extinction.brood_roar",
+  "sounds": [
+   {
+    "name": "extinction:brood_roar",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "stone_roar": {
+  "subtitle": "subtitles.extinction.stone_roar",
+  "sounds": [
+   {
+    "name": "extinction:stone_roar",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "sky_scream": {
+  "subtitle": "subtitles.extinction.sky_scream",
+  "sounds": [
+   {
+    "name": "extinction:sky_scream",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "omega_roar": {
+  "subtitle": "subtitles.extinction.omega_roar",
+  "sounds": [
+   {
+    "name": "extinction:omega_roar",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "slam": {
+  "subtitle": "subtitles.extinction.slam",
+  "sounds": [
+   {
+    "name": "extinction:slam",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "stomp": {
+  "subtitle": "subtitles.extinction.stomp",
+  "sounds": [
+   {
+    "name": "extinction:stomp"
+   }
+  ]
+ },
+ "venom_spit": {
+  "subtitle": "subtitles.extinction.venom_spit",
+  "sounds": [
+   {
+    "name": "extinction:venom_spit"
+   }
+  ]
+ },
+ "summon": {
+  "subtitle": "subtitles.extinction.summon",
+  "sounds": [
+   {
+    "name": "extinction:summon",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "meteor_charge": {
+  "subtitle": "subtitles.extinction.meteor_charge",
+  "sounds": [
+   {
+    "name": "extinction:meteor_charge",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "meteor_beam": {
+  "subtitle": "subtitles.extinction.meteor_beam",
+  "sounds": [
+   {
+    "name": "extinction:meteor_beam",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "meteor_fall": {
+  "subtitle": "subtitles.extinction.meteor_fall",
+  "sounds": [
+   {
+    "name": "extinction:meteor_fall",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "meteor_impact": {
+  "subtitle": "subtitles.extinction.meteor_impact",
+  "sounds": [
+   {
+    "name": "extinction:meteor_impact",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "ability": {
+  "subtitle": "subtitles.extinction.ability",
+  "sounds": [
+   {
+    "name": "extinction:ability"
+   }
+  ]
+ },
+ "giant_roar": {
+  "subtitle": "subtitles.extinction.giant_roar",
+  "sounds": [
+   {
+    "name": "extinction:giant_roar",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "giant_grunt": {
+  "subtitle": "subtitles.extinction.giant_grunt",
+  "sounds": [
+   {
+    "name": "extinction:giant_grunt"
+   }
+  ]
+ },
+ "giant_hurt": {
+  "subtitle": "subtitles.extinction.giant_hurt",
+  "sounds": [
+   {
+    "name": "extinction:giant_hurt"
+   }
+  ]
+ }
+}

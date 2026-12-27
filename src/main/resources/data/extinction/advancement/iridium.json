@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "extinction:iridium_chestplate"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.extinction.iridium.title"
+  },
+  "description": {
+   "translate": "advancements.extinction.iridium.description"
+  },
+  "icon": {
+   "id": "extinction:iridium_chestplate"
+  },
+  "frame": "task"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "parent": "extinction:skytyrant"
+}

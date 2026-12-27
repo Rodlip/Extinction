@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "extinction:broodmother_claw",
+ "base": "extinction:amber_pickaxe",
+ "addition": "extinction:cretacite_ingot",
+ "result": {
+  "id": "extinction:cretacite_pickaxe"
+ }
+}

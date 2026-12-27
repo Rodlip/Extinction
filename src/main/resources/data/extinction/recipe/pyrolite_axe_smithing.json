@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "extinction:titan_plate",
+ "base": "extinction:cretacite_axe",
+ "addition": "extinction:pyrolite_ingot",
+ "result": {
+  "id": "extinction:pyrolite_axe"
+ }
+}

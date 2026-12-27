@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "LLL",
+  "XTX",
+  "B B"
+ ],
+ "key": {
+  "L": "minecraft:leather",
+  "B": "extinction:dino_bone",
+  "T": "extinction:broodmother_claw",
+  "X": "extinction:cretacite_block"
+ },
+ "result": {
+  "id": "extinction:brachiosaurus_saddle"
+ }
+}

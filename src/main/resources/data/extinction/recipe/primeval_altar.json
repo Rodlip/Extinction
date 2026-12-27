@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BAB",
+  "SAS",
+  "SSS"
+ ],
+ "key": {
+  "B": "extinction:dino_bone",
+  "A": "extinction:amber_block",
+  "S": "minecraft:stone_bricks"
+ },
+ "result": {
+  "id": "extinction:primeval_altar"
+ }
+}

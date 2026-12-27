@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "XCX",
+  "XTX",
+  "XXX"
+ ],
+ "key": {
+  "X": "extinction:pyrolite_ingot",
+  "T": "extinction:storm_core",
+  "C": "extinction:dino_bone"
+ },
+ "result": {
+  "id": "extinction:storm_core",
+  "count": 2
+ }
+}

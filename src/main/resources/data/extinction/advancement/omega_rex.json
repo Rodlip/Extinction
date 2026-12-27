@@ -1,0 +1,34 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:entity_type": "extinction:omega_rex"
+     }
+    }
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.extinction.omega_rex.title"
+  },
+  "description": {
+   "translate": "advancements.extinction.omega_rex.description"
+  },
+  "icon": {
+   "id": "extinction:extinction_totem"
+  },
+  "frame": "challenge"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "parent": "extinction:iridium"
+}

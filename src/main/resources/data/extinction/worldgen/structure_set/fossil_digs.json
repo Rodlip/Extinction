@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "extinction:fossil_dig",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 13,
+  "separation": 5,
+  "salt": 66038002
+ }
+}

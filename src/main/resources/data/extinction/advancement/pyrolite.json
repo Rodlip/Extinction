@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "extinction:pyrolite_chestplate"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.extinction.pyrolite.title"
+  },
+  "description": {
+   "translate": "advancements.extinction.pyrolite.description"
+  },
+  "icon": {
+   "id": "extinction:pyrolite_chestplate"
+  },
+  "frame": "task"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "parent": "extinction:stonehide"
+}

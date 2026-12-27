@@ -1,0 +1,6 @@
+accessWidener	v2	official
+accessible	class	net/minecraft/world/item/ItemCooldowns$CooldownInstance
+accessible	method	net/minecraft/world/item/ItemCooldowns$CooldownInstance	<init>	(II)V
+accessible	field	net/minecraft/world/item/ItemCooldowns	cooldowns	Ljava/util/Map;
+accessible	method	net/minecraft/client/renderer/rendertype/RenderType	create	(Ljava/lang/String;Lnet/minecraft/client/renderer/rendertype/RenderSetup;)Lnet/minecraft/client/renderer/rendertype/RenderType;
+accessible	field	net/minecraft/client/renderer/RenderPipelines	DRAGON_RAYS_SNIPPET	Lcom/mojang/renderpearl/api/pipeline/RenderPipeline$Snippet;

@@ -1,0 +1,1 @@
+{"texture":[256,256],"bones":[{"name":"main","parent":null,"pivot":[0.0,0.0,0.0],"rotation":[0.0,0.0,0.0],"boxes":[{"uv":[0,68],"origin":[-16,-16,-16],"size":[32,32,32],"grow":0}]},{"name":"clouds","parent":"main","pivot":[0.0,0.0,0.0],"rotation":[0.0,0.0,0.0],"boxes":[{"uv":[0,0],"origin":[-17,-17,-17],"size":[34,34,34],"grow":0}]}]}

@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "extinction:broodmother_claw",
+ "base": "extinction:amber_chestplate",
+ "addition": "extinction:cretacite_ingot",
+ "result": {
+  "id": "extinction:cretacite_chestplate"
+ }
+}

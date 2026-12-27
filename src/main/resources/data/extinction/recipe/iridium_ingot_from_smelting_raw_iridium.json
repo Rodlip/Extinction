@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": "extinction:raw_iridium",
+ "result": {
+  "id": "extinction:iridium_ingot"
+ },
+ "experience": 1.5,
+ "cookingtime": 200,
+ "group": "iridium_ingot"
+}

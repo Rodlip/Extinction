@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "extinction-test",
+	"version": "1.0.0",
+	"name": "Extinction tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"dev.extinction.test.ServerTests"
+		],
+		"fabric-client-gametest": [
+			"dev.extinction.test.ClientScenes"
+		],
+		"preLaunch": [
+			"dev.extinction.test.Watchdog"
+		]
+	},
+	"depends": {
+		"extinction": "*"
+	},
+	"mixins": [
+		{
+			"config": "extinction-test.mixins.json",
+			"environment": "client"
+		}
+	]
+}

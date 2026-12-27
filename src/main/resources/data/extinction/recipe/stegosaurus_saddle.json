@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "LLL",
+  "BLB"
+ ],
+ "key": {
+  "L": "minecraft:leather",
+  "B": "extinction:dino_bone"
+ },
+ "result": {
+  "id": "extinction:stegosaurus_saddle"
+ }
+}

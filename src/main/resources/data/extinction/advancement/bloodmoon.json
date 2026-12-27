@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "extinction:bloodmoon"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.extinction.bloodmoon.title"
+  },
+  "description": {
+   "translate": "advancements.extinction.bloodmoon.description"
+  },
+  "icon": {
+   "id": "extinction:bloodmoon"
+  },
+  "frame": "challenge"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "parent": "extinction:broken_bloodmoon"
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "LLL",
+  "ALA",
+  "B B"
+ ],
+ "key": {
+  "L": "minecraft:leather",
+  "B": "extinction:dino_bone",
+  "A": "extinction:amber"
+ },
+ "result": {
+  "id": "extinction:triceratops_saddle"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "XCX",
+  "XTX",
+  "XXX"
+ ],
+ "key": {
+  "X": "extinction:cretacite_ingot",
+  "T": "extinction:titan_plate",
+  "C": "extinction:dino_bone"
+ },
+ "result": {
+  "id": "extinction:titan_plate",
+  "count": 2
+ }
+}

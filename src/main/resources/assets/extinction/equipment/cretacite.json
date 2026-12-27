@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "extinction:cretacite"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "extinction:cretacite"
+   }
+  ]
+ }
+}

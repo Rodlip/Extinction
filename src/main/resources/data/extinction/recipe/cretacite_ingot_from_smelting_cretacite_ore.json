@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": "extinction:cretacite_ore",
+ "result": {
+  "id": "extinction:cretacite_ingot"
+ },
+ "experience": 1.5,
+ "cookingtime": 200,
+ "group": "cretacite_ingot"
+}

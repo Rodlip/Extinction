@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "FTF",
+  "XLX",
+  "B B"
+ ],
+ "key": {
+  "L": "minecraft:leather",
+  "B": "extinction:dino_bone",
+  "T": "extinction:titan_plate",
+  "X": "extinction:pyrolite_ingot",
+  "F": "minecraft:feather"
+ },
+ "result": {
+  "id": "extinction:pteranodon_saddle"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "extinction:cretacite_chestplate"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "title": {
+   "translate": "advancements.extinction.cretacite.title"
+  },
+  "description": {
+   "translate": "advancements.extinction.cretacite.description"
+  },
+  "icon": {
+   "id": "extinction:cretacite_chestplate"
+  },
+  "frame": "task"
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ],
+ "parent": "extinction:broodmother"
+}

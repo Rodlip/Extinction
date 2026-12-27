@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "extinction:cretacite_block"
+ ],
+ "result": {
+  "id": "extinction:cretacite_ingot",
+  "count": 9
+ }
+}

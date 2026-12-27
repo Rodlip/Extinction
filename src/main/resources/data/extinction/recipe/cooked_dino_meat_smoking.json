@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smoking",
+ "ingredient": "extinction:raw_dino_meat",
+ "result": {
+  "id": "extinction:cooked_dino_meat"
+ },
+ "experience": 0.35,
+ "cookingtime": 100
+}

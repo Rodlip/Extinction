@@ -1,0 +1,14 @@
+{
+ "values": [
+  "extinction:amber_ore",
+  "extinction:deepslate_amber_ore",
+  "extinction:cretacite_ore",
+  "extinction:pyrolite_ore",
+  "extinction:iridium_ore",
+  "extinction:amber_block",
+  "extinction:cretacite_block",
+  "extinction:pyrolite_block",
+  "extinction:iridium_block",
+  "extinction:primeval_altar"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CAC",
+  "AMA",
+  "CAC"
+ ],
+ "key": {
+  "C": "extinction:raptor_claw",
+  "A": "extinction:amber",
+  "M": "extinction:raw_dino_meat"
+ },
+ "result": {
+  "id": "extinction:brood_totem"
+ }
+}

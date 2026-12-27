@@ -1,0 +1,291 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "extinction:block/primeval_altar_side",
+  "side": "extinction:block/primeval_altar_side",
+  "top": "extinction:block/primeval_altar_top",
+  "runes": "extinction:block/primeval_altar_runes",
+  "glyph": "extinction:block/primeval_altar_glyph"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    4,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      0,
+      12,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    4,
+    3
+   ],
+   "to": [
+    13,
+    11,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      3,
+      5,
+      13,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      3,
+      5,
+      13,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      3,
+      5,
+      13,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      3,
+      5,
+      13,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#top",
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      5
+     ]
+    },
+    "up": {
+     "texture": "#top",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#side",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2.98,
+    4,
+    2.98
+   ],
+   "to": [
+    13.02,
+    11,
+    13.02
+   ],
+   "faces": {
+    "north": {
+     "texture": "#runes",
+     "uv": [
+      2.98,
+      5,
+      13.02,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#runes",
+     "uv": [
+      2.98,
+      5,
+      13.02,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#runes",
+     "uv": [
+      2.98,
+      5,
+      13.02,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#runes",
+     "uv": [
+      2.98,
+      5,
+      13.02,
+      12
+     ]
+    }
+   },
+   "light_emission": 15
+  },
+  {
+   "from": [
+    0,
+    16.01,
+    0
+   ],
+   "to": [
+    16,
+    16.01,
+    16
+   ],
+   "light_emission": 15,
+   "faces": {
+    "up": {
+     "texture": "#glyph",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  }
+ ]
+}

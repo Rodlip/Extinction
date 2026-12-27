@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "extinction:storm_core",
+ "base": "extinction:pyrolite_helmet",
+ "addition": "extinction:iridium_ingot",
+ "result": {
+  "id": "extinction:iridium_helmet"
+ }
+}

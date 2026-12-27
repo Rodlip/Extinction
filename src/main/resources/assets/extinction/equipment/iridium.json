@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "extinction:iridium"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "extinction:iridium"
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "XCX",
+  "XTX",
+  "XXX"
+ ],
+ "key": {
+  "X": "extinction:amber",
+  "T": "extinction:broodmother_claw",
+  "C": "extinction:dino_bone"
+ },
+ "result": {
+  "id": "extinction:broodmother_claw",
+  "count": 2
+ }
+}

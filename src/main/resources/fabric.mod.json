@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "extinction",
+	"version": "${version}",
+	"name": "Extinction",
+	"description": "Dinosaurs, ancient ores, and four boss fights that end with a meteor.",
+	"authors": [
+		"rodlip"
+	],
+	"license": "MIT",
+	"icon": "assets/extinction/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.extinction.Extinction"
+		],
+		"client": [
+			"dev.extinction.client.ExtinctionClient"
+		]
+	},
+	"accessWidener": "extinction.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"mixins": [
+		"extinction.mixins.json",
+		{
+			"config": "extinction.client.mixins.json",
+			"environment": "client"
+		}
+	]
+}

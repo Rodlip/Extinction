@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "extinction:arena_verdant",
+   "weight": 1
+  },
+  {
+   "structure": "extinction:arena_scorched",
+   "weight": 1
+  },
+  {
+   "structure": "extinction:arena_frozen",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 74,
+  "separation": 27,
+  "salt": 66038001
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:blasting",
+ "ingredient": "extinction:iridium_ore",
+ "result": {
+  "id": "extinction:iridium_ingot"
+ },
+ "experience": 1.5,
+ "cookingtime": 100,
+ "group": "iridium_ingot"
+}
